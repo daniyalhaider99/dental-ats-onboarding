@@ -40,7 +40,7 @@ gem "thruster", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 2.0"
 
-gem "pdf-reader", "~> 2.14"
+gem "pdf-reader", "~> 2.16"
 gem "docx", "~> 0.8"
 gem "json-schema", "~> 6.2"
 gem "phonelib", "~> 0.10"
