@@ -65,7 +65,7 @@ end
 
 group :test do
   gem "shoulda-matchers", "~> 8.0"
-  gem "webmock", "~> 3.24"
+  gem "webmock", "~> 3.26"
   gem "capybara"
   gem "selenium-webdriver"
 end
